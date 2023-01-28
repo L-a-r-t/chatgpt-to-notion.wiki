@@ -1,1 +1,1 @@
-Welcome to the chatgpt-to-notion wiki!
+Welcome to the ChatGPT to Notion wiki! Here you'll find the [extension's FAQ.](https://github.com/L-a-r-t/chatgpt-to-notion/wiki/FAQ)
