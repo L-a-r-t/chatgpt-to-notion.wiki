@@ -1,5 +1,39 @@
 Here's a list of frequently asked questions, the list will be updated periodically.
 
+## Why does the extension need to access 4 different webpages?## 
+
+To work properly the extension needs to access the following websites: 
+
+- [api.notion.com](http://api.notion.com/)
+    
+    <aside>
+    The saving process means that there is a back-and-forth between the extension and Notion’s API.
+    
+    </aside>
+    
+- [chat.openai.com](http://chat.openai.com/)
+    
+    <aside>
+    The extension needs to access ChatGPT’s page to scrape the chat that you are saving.
+    
+    </aside>
+    
+- [chatgpt-to-notion.onrender.com](http://chatgpt-to-notion.onrender.com/)
+    
+    <aside>
+    For more security, the credentials (access token) issued by Notion to identify the extension and allow it to act in your workspace are stored remotely on the long-term. Storing them locally in your browser would allow them to be compromised. The source corde for that remote server can be found [on the extension’s GitHub.](https://github.com/L-a-r-t/chatgpt-to-notion/tree/server)
+    
+    </aside>
+    
+    Take note that removing the extension’s access to your Notion workspace (Settings > My connections) will stop it from being able to access your workpsace as long as you don’t reinstall it and redo the authentification process.
+    
+- theo-lartigau.notion.site
+    
+    <aside>
+    As part of the Notion authentification process, you are redirected on a webpage choosen by the Notion integration’s maker. Notion’s API response is url-encoded which means that the extension needs to access the redirect page to fetch it. In the case of this extension, that redirect page is [the parent page of this FAQ.](https://theo-lartigau.notion.site/theo-lartigau/ChatGPT-to-Notion-af29d9538dca4493a15bb4ed0fde7f91)
+    
+    </aside>
+
 ## How does saving an individual answer work?
 
 On the side of every ChatGPT answer, you’ll find a pin icon that allows you to save specifically that answer.
