@@ -1,6 +1,6 @@
 Here's a list of frequently asked questions, the list will be updated periodically.
 
-## Why does the extension need to access 4 different webpages?## 
+## Why does the extension need to access 4 different webpages?
 
 To work properly the extension needs to access the following websites: 
 
@@ -20,7 +20,7 @@ To work properly the extension needs to access the following websites:
     
 - theo-lartigau.notion.site
     
-    As part of the Notion authentification process, you are redirected on a webpage choosen by the Notion integration’s maker. Notion’s API response is url-encoded which means that the extension needs to access the redirect page to fetch it. In the case of this extension, that redirect page is [the parent page of this FAQ.](https://theo-lartigau.notion.site/theo-lartigau/ChatGPT-to-Notion-af29d9538dca4493a15bb4ed0fde7f91)
+    As part of the Notion authentification process, you are redirected on a webpage choosen by the Notion integration’s maker. Notion’s API response is url-encoded which means that the extension needs to access the redirect page to fetch it. In the case of this extension, that redirect page is [the following.](https://theo-lartigau.notion.site/theo-lartigau/ChatGPT-to-Notion-af29d9538dca4493a15bb4ed0fde7f91)
 
 ## How does saving an individual answer work?
 
