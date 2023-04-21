@@ -22,6 +22,15 @@ To work properly the extension needs to access the following websites:
     
     As part of the Notion authentification process, you are redirected on a webpage choosen by the Notion integration’s maker. Notion’s API response is url-encoded which means that the extension needs to access the redirect page to fetch it. In the case of this extension, that redirect page is [the following.](https://theo-lartigau.notion.site/theo-lartigau/ChatGPT-to-Notion-af29d9538dca4493a15bb4ed0fde7f91)
 
+## About sponsored content
+
+As a way to make further work on the extension worthwhile, I have decided to include affiliated content in very specific parts of the extension, which are the following:
+
+- The top of the extension’s Notion page
+- The extension’s popup after a successful save
+
+These spots were picked as a way to make this as unintrusive as possible. Each current and future sponsor is validated by me (to insure their honesty and relevancy) and the banners are implemented manually into the extension’s code. As such, **NO DATA IS COLLECTED** or shared with any 3rd party to make this possible, and never will be.
+
 ## How does saving an individual answer work?
 
 On the side of every ChatGPT answer, you’ll find a pin icon that allows you to save specifically that answer.
